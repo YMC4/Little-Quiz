@@ -1,0 +1,14 @@
+.page__section{
+    background-color: cyan;
+    margin-bottom: 0.5rem;
+}
+
+
+
+.page__section--header{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    font-size: var(--font-size-link);
+    font-weight: bold;
+}

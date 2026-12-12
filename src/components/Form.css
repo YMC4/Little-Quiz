@@ -1,0 +1,17 @@
+.form__legend{
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+
+.form{
+    gap: 0.5rem;
+}
+
+.form__title{
+    margin-bottom: 0.5rem;
+}
+
+.form__fieldset{
+    margin-bottom: 0.5rem;
+}

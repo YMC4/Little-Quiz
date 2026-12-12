@@ -1,0 +1,9 @@
+.page{
+    height: fit-content;
+    background-color: red;
+    padding-inline: 2rem;
+    padding-block: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}

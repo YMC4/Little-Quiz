@@ -1,0 +1,21 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family:"Inter";
+}
+
+:root{
+  --body-padding:25rem;
+  --section-padding-block: 0.5rem;
+
+
+  --font-size-h1:2rem;
+  --font-size-link:1rem;
+
+}
+
+
+body{
+  padding-inline: var(--body-padding);
+}
