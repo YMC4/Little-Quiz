@@ -14,25 +14,13 @@ export const Form = ({title, children, onSubmitHandler} : {title:string, childre
 }
 
 
-export const QuizForm = () =>{
+export const QuizForm = ({formSubmitHandler}: {formSubmitHandler:(ev: React.SubmitEvent<HTMLFormElement>) => void}) =>{
 
-    function handleFormSubmit(ev: React.SubmitEvent<HTMLFormElement>){
-        ev.preventDefault();    
-        const formData = new FormData(ev.currentTarget);
-        
-        const numberQuestions = formData.getAll("numberQuestions");
-        const questionNature = formData.getAll("questionNature");
-
-
-        
-
-
-        console.log(numberQuestions, questionNature)
-    }
+    
 
 
     return(
-        <Form title="Create a Quiz" onSubmitHandler={handleFormSubmit}>
+        <Form title="Create a Quiz" onSubmitHandler={formSubmitHandler}>
 
         <fieldset className="form__fieldset">
             <legend className="form__legend">Number of questions</legend>
