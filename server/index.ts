@@ -1,0 +1,30 @@
+import express from "express"
+import type { Request, Response } from "express"
+import cors from "cors"
+
+
+
+const app = express();
+app.use(cors({ origin: "http://localhost:5173" }));
+app.use(express.json());
+
+
+interface ResponseBody {
+    status: number,
+    payload: any;
+}
+
+app.post("/fetch/quiz", (req : Request, res : Response) =>{
+
+    console.log("okj")
+    const responseBody : ResponseBody = {
+        status:200,
+        payload:null,
+    }
+    res.send(responseBody);
+})
+
+
+
+
+app.listen(3000, () => console.log('Server is listening on port 3000'));
