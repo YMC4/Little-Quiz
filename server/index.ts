@@ -1,7 +1,7 @@
 import express from "express"
 import type { Request, Response } from "express"
 import cors from "cors"
-
+import { QuestionsDB } from "./question";
 
 
 const app = express();
@@ -14,7 +14,7 @@ interface ResponseBody {
     payload: any;
 }
 
-app.post("/fetch/quiz", (req : Request, res : Response) =>{
+app.post("/fetch/quiz", QuestionsDB.getAllQuestions ,(req : Request, res : Response) =>{
 
     console.log("okj")
     const responseBody : ResponseBody = {
