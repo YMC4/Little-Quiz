@@ -1,7 +1,14 @@
 [
     {
-        "question" : "How much gives 3 + 4 - 2",
+        "question" : "3 + 4 - 2",
         "answer" : "5"
-        
+    },
+    {
+        "question" : "2*4 + 6",
+        "answer" : "14"
+    },
+    {
+        "question" : "4 + 7 + 1",
+        "answer" : "12"
     }
 ]

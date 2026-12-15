@@ -26,7 +26,7 @@ export const api = {
             })
 
 
-            console.log(response);
+            console.log(await response.json());
 
         }
         

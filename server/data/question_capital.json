@@ -1,7 +1,134 @@
 [
     {
-        "question" : "What is the capital of Canada?",
+        "question" : "Canada",
         "answer" : "Ottawa"
-        
+    },
+    {
+        "question" : "France",
+        "answer" : "Paris"
+    },
+    {
+        "question" : "Mexico",
+        "answer" : "Mexico City"
+    },
+    {
+        "question" : "Australia",
+        "answer" : "Canberra"
+    },
+    {
+        "question" : "Brazil",
+        "answer" : "Brasília"
+    },
+    {
+        "question" : "Japan",
+        "answer" : "Tokyo"
+    },
+    {
+        "question" : "Egypt",
+        "answer" : "Cairo"
+    },
+    {
+        "question" : "India",
+        "answer" : "New Delhi"
+    },
+    {
+        "question" : "Germany",
+        "answer" : "Berlin"
+    },
+    {
+        "question" : "Italy",
+        "answer" : "Rome"
+    },
+    {
+        "question" : "Spain",
+        "answer" : "Madrid"
+    },
+    {
+        "question" : "Argentina",
+        "answer" : "Buenos Aires"
+    },
+    {
+        "question" : "Turkey",
+        "answer" : "Ankara"
+    },
+    {
+        "question" : "Kenya",
+        "answer" : "Nairobi"
+    },
+    {
+        "question" : "Nigeria",
+        "answer" : "Abuja"
+    },
+    {
+        "question" : "Norway",
+        "answer" : "Oslo"
+    },
+    {
+        "question" : "Sweden",
+        "answer" : "Stockholm"
+    },
+    {
+        "question" : "Poland",
+        "answer" : "Warsaw"
+    },
+    {
+        "question" : "Portugal",
+        "answer" : "Lisbon"
+    },
+    {
+        "question" : "Greece",
+        "answer" : "Athens"
+    },
+    {
+        "question" : "Thailand",
+        "answer" : "Bangkok"
+    },
+    {
+        "question" : "Vietnam",
+        "answer" : "Hanoi"
+    },
+    {
+        "question" : "South Korea",
+        "answer" : "Seoul"
+    },
+    {
+        "question" : "Peru",
+        "answer" : "Lima"
+    },
+    {
+        "question" : "Chile",
+        "answer" : "Santiago"
+    },
+    {
+        "question" : "Colombia",
+        "answer" : "Bogotá"
+    },
+    {
+        "question" : "New Zealand",
+        "answer" : "Wellington"
+    },
+    {
+        "question" : "Ireland",
+        "answer" : "Dublin"
+    },
+    {
+        "question" : "Morocco",
+        "answer" : "Rabat"
+    },
+    {
+        "question" : "Ethiopia",
+        "answer" : "Addis Ababa"
+    },
+    {
+        "question" : "Switzerland",
+        "answer" : "Bern"
+    },
+    {
+        "question" : "Cuba",
+        "answer" : "Havana"
+    },
+    {
+        "question" : "Indonesia",
+        "answer" : "Jakarta"
     }
 ]

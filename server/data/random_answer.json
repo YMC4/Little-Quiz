@@ -1,0 +1,7 @@
+{
+    "0" : [32, 54, 12, 67 ,54],
+    "1" : ["Washington", "Bangkok", "Paris", "Mexico City", "Ottawa", "London"],
+    "2" : ["1912", "1939", "1945", "1914", "1918", "1928", "1930"],
+    "3" : ["France", "Canada", "United States of America", "Egypt", "Mexico", "Russia", "China"],
+    "4" : ["Ottawa", "Washington", "Le Cairo", "Beijing", "Tokyo", "Ouagadougou"]
+}

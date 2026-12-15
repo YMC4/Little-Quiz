@@ -1,6 +1,130 @@
 [
     {
-        "question" : "Where are the NHL hockey team called Les Canadiens?",
+        "question" : "Les Canadiens de ...?",
         "answer" : "Montreal"
+    },
+    {
+        "question" : "The ... Panthers?",
+        "answer" : "Florida"
+    },
+    {
+        "question" : "The ... Hurricanes?",
+        "answer" : "Carolina"
+    },
+    {
+        "question" : "The ... Bruins?",
+        "answer" : "Boston"
+    },
+    {
+        "question" : "The ... Sabres?",
+        "answer" : "Buffalo"
+    },
+    {
+        "question" : "The ... Red Wings?",
+        "answer" : "Detroit"
+    },
+    {
+        "question" : "The ... Senators?",
+        "answer" : "Ottawa"
+    },
+    {
+        "question" : "The ... Lightning?",
+        "answer" : "Tampa Bay"
+    },
+    {
+        "question" : "The ... Maple Leafs?",
+        "answer" : "Toronto"
+    },
+    {
+        "question" : "The ... Blue Jackets?",
+        "answer" : "Columbus"
+    },
+    {
+        "question" : "The ... Devils?",
+        "answer" : "New Jersey"
+    },
+    {
+        "question" : "The ... Islanders?",
+        "answer" : "New York"
+    },
+    {
+        "question" : "The ... Rangers?",
+        "answer" : "New York"
+    },
+    {
+        "question" : "The ... Flyers?",
+        "answer" : "Philadelphia"
+    },
+    {
+        "question" : "The ... Penguins?",
+        "answer" : "Pittsburgh"
+    },
+    {
+        "question" : "The ... Capitals?",
+        "answer" : "Washington"
+    },
+    {
+        "question" : "The ... Blackhawks?",
+        "answer" : "Chicago"
+    },
+    {
+        "question" : "The ... Avalanche?",
+        "answer" : "Colorado"
+    },
+    {
+        "question" : "The ... Stars?",
+        "answer" : "Dallas"
+    },
+    {
+        "question" : "The ... Wild?",
+        "answer" : "Minnesota"
+    },
+    {
+        "question" : "The ... Predators?",
+        "answer" : "Nashville"
+    },
+    {
+        "question" : "The ... Blues?",
+        "answer" : "St. Louis"
+    },
+    {
+        "question" : "The ... Mammoth?",
+        "answer" : "Utah"
+    },
+    {
+        "question" : "The ... Jets?",
+        "answer" : "Winnipeg"
+    },
+    {
+        "question" : "The ... Ducks?",
+        "answer" : "Anaheim"
+    },
+    {
+        "question" : "The ... Flames?",
+        "answer" : "Calgary"
+    },
+    {
+        "question" : "The ... Oilers?",
+        "answer" : "Edmonton"
+    },
+    {
+        "question" : "The ... Kings?",
+        "answer" : "Los Angeles"
+    },
+    {
+        "question" : "The ... Sharks?",
+        "answer" : "San Jose"
+    },
+    {
+        "question" : "The ... Kraken?",
+        "answer" : "Seattle"
+    },
+    {
+        "question" : "The ... Canucks?",
+        "answer" : "Vancouver"
+    },
+    {
+        "question" : "The ... Golden Knights?",
+        "answer" : "Vegas"
     }
 ]
