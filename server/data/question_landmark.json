@@ -2,6 +2,13 @@
     {
         "question" : "The Leaning tower of Pisa",
         "answer" : "Italy"
-        
+    },
+    {
+        "question" : "The Eiffel Tower",
+        "answer" : "France"
+    },
+    {
+        "question" : "The Gizeh Pyramid",
+        "answer" : "Egypt"
     }
 ]

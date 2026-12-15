@@ -1,7 +1,14 @@
 [
     {
-        "question" : "World War 2",
+        "question" : "World War 2 start",
         "answer" : "1939"
-        
+    },
+    {
+        "question" : "Titanic Sinking",
+        "answer" : "1912"
+    },
+    {
+        "question" : "World War 1 start",
+        "answer" : "1914"
     }
 ]
