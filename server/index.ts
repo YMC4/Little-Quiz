@@ -1,7 +1,7 @@
 import express from "express"
 import type { Request, Response } from "express"
 import cors from "cors"
-import { QuestionsDB } from "./question";
+import { QuestionsDB } from "./question.ts";
 
 
 const app = express();
