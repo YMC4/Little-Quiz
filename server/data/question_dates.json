@@ -10,5 +10,125 @@
     {
         "question" : "World War 1 start",
         "answer" : "1914"
+    },
+    {
+        "question" : "World War 2 end",
+        "answer" : "1945"
+    },
+    {
+        "question" : "World War 1 end",
+        "answer" : "1918"
+    },
+    {
+        "question" : "Fall of the Berlin Wall",
+        "answer" : "1989"
+    },
+    {
+        "question" : "Apollo 11 Moon Landing",
+        "answer" : "1969"
+    },
+    {
+        "question" : "French Revolution start",
+        "answer" : "1789"
+    },
+    {
+        "question" : "American Declaration of Independence",
+        "answer" : "1776"
+    },
+    {
+        "question" : "Columbus reaches the Americas",
+        "answer" : "1492"
+    },
+    {
+        "question" : "Fall of Constantinople",
+        "answer" : "1453"
+    },
+    {
+        "question" : "Battle of Hastings",
+        "answer" : "1066"
+    },
+    {
+        "question" : "Signing of the Magna Carta",
+        "answer" : "1215"
+    },
+    {
+        "question" : "Canadian Confederation",
+        "answer" : "1867"
+    },
+    {
+        "question" : "American Civil War start",
+        "answer" : "1861"
+    },
+    {
+        "question" : "Russian Revolution",
+        "answer" : "1917"
+    },
+    {
+        "question" : "Wall Street Crash",
+        "answer" : "1929"
+    },
+    {
+        "question" : "Chernobyl disaster",
+        "answer" : "1986"
+    },
+    {
+        "question" : "September 11 attacks",
+        "answer" : "2001"
+    },
+    {
+        "question" : "Dissolution of the Soviet Union",
+        "answer" : "1991"
+    },
+    {
+        "question" : "Fall of the Western Roman Empire",
+        "answer" : "476"
+    },
+    {
+        "question" : "Battle of Waterloo",
+        "answer" : "1815"
+    },
+    {
+        "question" : "First flight of the Wright brothers",
+        "answer" : "1903"
+    },
+    {
+        "question" : "Great Fire of London",
+        "answer" : "1666"
+    },
+    {
+        "question" : "Eruption of Vesuvius destroying Pompeii",
+        "answer" : "79"
+    },
+    {
+        "question" : "Assassination of John F. Kennedy",
+        "answer" : "1963"
+    },
+    {
+        "question" : "Independence of India",
+        "answer" : "1947"
+    },
+    {
+        "question" : "Korean War start",
+        "answer" : "1950"
+    },
+    {
+        "question" : "Treaty of Versailles",
+        "answer" : "1919"
+    },
+    {
+        "question" : "Cuban Missile Crisis",
+        "answer" : "1962"
+    },
+    {
+        "question" : "Release of Nelson Mandela",
+        "answer" : "1990"
+    },
+    {
+        "question" : "Martin Luther's 95 Theses",
+        "answer" : "1517"
+    },
+    {
+        "question" : "Napoleon crowned Emperor",
+        "answer" : "1804"
     }
 ]

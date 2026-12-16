@@ -10,5 +10,125 @@
     {
         "question" : "4 + 7 + 1",
         "answer" : "12"
+    },
+    {
+        "question" : "8 + 5 - 3",
+        "answer" : "10"
+    },
+    {
+        "question" : "9 * 3",
+        "answer" : "27"
+    },
+    {
+        "question" : "36 / 6",
+        "answer" : "6"
+    },
+    {
+        "question" : "15 - 7 + 4",
+        "answer" : "12"
+    },
+    {
+        "question" : "6 * 7",
+        "answer" : "42"
+    },
+    {
+        "question" : "48 / 8",
+        "answer" : "6"
+    },
+    {
+        "question" : "12 + 13 + 5",
+        "answer" : "30"
+    },
+    {
+        "question" : "50 - 18",
+        "answer" : "32"
+    },
+    {
+        "question" : "7 * 8 - 10",
+        "answer" : "46"
+    },
+    {
+        "question" : "81 / 9 + 4",
+        "answer" : "13"
+    },
+    {
+        "question" : "3 * 4 + 5",
+        "answer" : "17"
+    },
+    {
+        "question" : "100 - 45 - 5",
+        "answer" : "50"
+    },
+    {
+        "question" : "24 / 3 * 2",
+        "answer" : "16"
+    },
+    {
+        "question" : "9 + 6 * 2",
+        "answer" : "21"
+    },
+    {
+        "question" : "5 * 5 - 7",
+        "answer" : "18"
+    },
+    {
+        "question" : "64 / 8 - 3",
+        "answer" : "5"
+    },
+    {
+        "question" : "14 + 27",
+        "answer" : "41"
+    },
+    {
+        "question" : "90 - 36",
+        "answer" : "54"
+    },
+    {
+        "question" : "11 * 4",
+        "answer" : "44"
+    },
+    {
+        "question" : "72 / 9",
+        "answer" : "8"
+    },
+    {
+        "question" : "2 * 9 + 3 * 4",
+        "answer" : "30"
+    },
+    {
+        "question" : "45 / 5 + 7",
+        "answer" : "16"
+    },
+    {
+        "question" : "20 - 4 * 3",
+        "answer" : "8"
+    },
+    {
+        "question" : "13 * 3",
+        "answer" : "39"
+    },
+    {
+        "question" : "8 * 6 / 4",
+        "answer" : "12"
+    },
+    {
+        "question" : "100 / 4 - 5",
+        "answer" : "20"
+    },
+    {
+        "question" : "17 + 8 - 12",
+        "answer" : "13"
+    },
+    {
+        "question" : "6 * 6 + 6",
+        "answer" : "42"
+    },
+    {
+        "question" : "99 - 47",
+        "answer" : "52"
+    },
+    {
+        "question" : "56 / 7 + 9",
+        "answer" : "17"
     }
 ]

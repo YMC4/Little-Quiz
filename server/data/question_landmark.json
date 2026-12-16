@@ -10,5 +10,125 @@
     {
         "question" : "The Gizeh Pyramid",
         "answer" : "Egypt"
+    },
+    {
+        "question" : "The Colosseum",
+        "answer" : "Italy"
+    },
+    {
+        "question" : "The Statue of Liberty",
+        "answer" : "United States of America"
+    },
+    {
+        "question" : "Big Ben",
+        "answer" : "United Kingdom"
+    },
+    {
+        "question" : "The Taj Mahal",
+        "answer" : "India"
+    },
+    {
+        "question" : "The Great Wall",
+        "answer" : "China"
+    },
+    {
+        "question" : "Machu Picchu",
+        "answer" : "Peru"
+    },
+    {
+        "question" : "Christ the Redeemer",
+        "answer" : "Brazil"
+    },
+    {
+        "question" : "The Sydney Opera House",
+        "answer" : "Australia"
+    },
+    {
+        "question" : "Petra",
+        "answer" : "Jordan"
+    },
+    {
+        "question" : "Angkor Wat",
+        "answer" : "Cambodia"
+    },
+    {
+        "question" : "Chichen Itza",
+        "answer" : "Mexico"
+    },
+    {
+        "question" : "The Acropolis of Athens",
+        "answer" : "Greece"
+    },
+    {
+        "question" : "The Sagrada Família",
+        "answer" : "Spain"
+    },
+    {
+        "question" : "The Brandenburg Gate",
+        "answer" : "Germany"
+    },
+    {
+        "question" : "The CN Tower",
+        "answer" : "Canada"
+    },
+    {
+        "question" : "Saint Basil's Cathedral",
+        "answer" : "Russia"
+    },
+    {
+        "question" : "The Hagia Sophia",
+        "answer" : "Turkey"
+    },
+    {
+        "question" : "Mount Rushmore",
+        "answer" : "United States of America"
+    },
+    {
+        "question" : "Neuschwanstein Castle",
+        "answer" : "Germany"
+    },
+    {
+        "question" : "Stonehenge",
+        "answer" : "United Kingdom"
+    },
+    {
+        "question" : "The Burj Khalifa",
+        "answer" : "United Arab Emirates"
+    },
+    {
+        "question" : "Table Mountain",
+        "answer" : "South Africa"
+    },
+    {
+        "question" : "The Moai statues of Easter Island",
+        "answer" : "Chile"
+    },
+    {
+        "question" : "The Forbidden City",
+        "answer" : "China"
+    },
+    {
+        "question" : "Mont-Saint-Michel",
+        "answer" : "France"
+    },
+    {
+        "question" : "The Alhambra",
+        "answer" : "Spain"
+    },
+    {
+        "question" : "Mount Fuji",
+        "answer" : "Japan"
+    },
+    {
+        "question" : "The Petronas Towers",
+        "answer" : "Malaysia"
+    },
+    {
+        "question" : "The Atomium",
+        "answer" : "Belgium"
+    },
+    {
+        "question" : "The Little Mermaid statue",
+        "answer" : "Denmark"
     }
 ]
