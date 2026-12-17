@@ -1,24 +1,42 @@
 import "./Quiz.css"
 import { useState } from "react";
-
+import { Question } from "./Question";
 
 export const Quiz = ({quizContent} : {quizContent:any}) =>{
-    const [quizQuestions, setQuizQuestions] = useState(returnRandomQuestionArray(quizContent));
+    const [quizQuestions, setQuizQuestions] = useState<any[]>(returnRandomQuestionArray(quizContent));
     console.log(quizQuestions)
 
-    
+    function handleQuestion(ev : any){
+        let points = 0;
+        ev.preventDefault();
+        alert('done!')
+        console.log(ev.target)
+        const form = new FormData(ev.currentTarget);
+        
+
+        for(let i = 0; i < quizQuestions.length; i++){
+            console.log(i)
+            console.log(form.getAll(`ans-${i+1}`), quizQuestions[i].goodAnswer)
+            if(quizQuestions[i].goodAnswer === form.getAll(`ans-${i+1}`)[0]){
+                points++;
+            }
+        }
+
+        alert(`You have ${points} points on ${quizQuestions.length}`);
 
 
-
+    }
 
     return(
-        <div>
+        <form onSubmit={handleQuestion}>
             <h1>Quiz</h1>
-        </div>
+            {(quizQuestions !== undefined || quizQuestions !== null) ? quizQuestions.map((question, id) => <Question questionID={id+1}  questionContent={question}/>) : null}
+            <button type="submit">Complete Quiz</button>
+        </form>
     )
 }
 
-function returnRandomQuestionArray(questionArray : any){
+function returnRandomQuestionArray(questionArray : any): any{
     let questionCount:number = 0;
 
     const curedQuestionArray = questionArray.filter((question:any[]) =>{
@@ -47,7 +65,7 @@ function returnRandomQuestionArray(questionArray : any){
 }
 
 
-function shuffleArray(arr:any[]){
+export function shuffleArray(arr:any[]){
     console.log(arr)
     const arrCopy = [...arr]
     const arrLength = arr.length;
