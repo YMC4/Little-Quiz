@@ -16,17 +16,22 @@ export const api = {
         const completeUrl : string = api.baseUrl+pckg.url;
 
         const response = await fetch(
-            
             completeUrl, 
             {
                 method:pckg.method,
                 body:pckg.body,
                 headers:pckg.headers,
 
-            })
+            });
+        if(response.ok){
+            const responseContent = await response.json();
+            if(responseContent.status === 200){
+                return responseContent;
+            }
 
+        }
 
-            console.log(await response.json());
+        
 
         }
         

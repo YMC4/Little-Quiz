@@ -16,11 +16,12 @@ interface ResponseBody {
 
 app.post("/fetch/quiz", QuestionsDB.getAllQuestions ,(req : Request, res : Response) =>{
 
-    console.log("okj", req.responsePackage)
     const responseBody : ResponseBody = {
         status:200,
         payload:req.responsePackage,
     }
+    const plain = JSON.parse(JSON.stringify(req.responsePackage));
+    console.dir(plain, { depth: null });
     res.json(responseBody);
 })
 

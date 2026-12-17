@@ -52,7 +52,6 @@ export const QuestionsDB = {
             completeQuestionArray.push(questionArray)
         }
 
-        console.log("good answers", completeQuestionArray, numberQuestionPerSubject)
         
 
         return completeQuestionArray;
@@ -65,7 +64,6 @@ export const QuestionsDB = {
 
         const questionContent = JSON.parse(await readFile(filePath,'utf-8'));
         const questionContentLength = questionContent.length;
-        console.log(questionContent, questionContentLength)
         let i = 0;
         let questionIdArray: number[] = [];
 
@@ -93,7 +91,6 @@ export const QuestionsDB = {
         const answerContent = JSON.parse(await readFile(filePath,'utf-8'));
         const answerRow = answerContent[String(questionNature)];
 
-        console.log("answerRow", answerRow)
         const completeQuestionList: Question[] = [];
         for(let i = 0; i <= questionListLength; i++){
 
@@ -111,7 +108,6 @@ export const QuestionsDB = {
             }
             completeQuestionList.push(new Question(questionsList[i].question, tempAnswerArray, questionsList[i].answer, questionNature))
             
-            console.log("ojweird", completeQuestionList)
 
 
         }
@@ -143,8 +139,6 @@ export const QuestionsDB = {
 
 
         const questionArray : Question[] = await QuestionsDB.fetchQuestions(numberQuestionPerSubject)
-        console.log('in getAllQuestions', questionArray)
-        console.log('before init', questionArray)
         req.responsePackage = questionArray;
 
         next();

@@ -6,27 +6,34 @@ import { Quiz } from "../components/Quiz"
 import type { ReactNode } from "react"
 import type { RequestPackage } from "../ts/api"
 import { api } from "../ts/api"
+
 export const QuizPage = () =>{
 
     const [definedQuiz, setDefinedQuiz] = useState(false);
-
+    const [quizContent, setQuizContent] = useState();
 
     function createQuiz(): ReactNode{
 
 
         return(
-            <Quiz />
+            <Quiz quizContent={quizContent} />
         )
     }
 
-    function handleFormSubmit(ev: React.SubmitEvent<HTMLFormElement>){
+    async function handleFormSubmit(ev: React.SubmitEvent<HTMLFormElement>){
         ev.preventDefault();    
         const formData = new FormData(ev.currentTarget);
         const numberQuestions = formData.getAll("numberQuestions");
         const questionNature = formData.getAll("questionNature");
 
-        if(numberQuestions.length === 0) alert("Please select the number of questions")
-        if(questionNature.length === 0) alert("Please select the nature of the questions")
+        if(numberQuestions.length === 0){
+            alert("Please select the number of questions");
+            return;
+        } 
+        if(questionNature.length === 0){
+            alert("Please select the nature of the questions")
+            return;
+        }
 
 
         const numberOfQuestions : number = Number(numberQuestions[0]);
@@ -35,10 +42,6 @@ export const QuizPage = () =>{
             questionNature: questionNature,
         })
         
-        
-        
-
-
         let packageToSend : RequestPackage = {
             url : "/fetch/quiz",
             headers: {"Content-Type": "application/json"},
@@ -46,9 +49,9 @@ export const QuizPage = () =>{
             body:requestBody
         }
 
-        api.fetch(packageToSend);
-
-        console.log(numberQuestions, questionNature)
+        const fetchedQuizContent = await api.fetch(packageToSend);
+        setQuizContent(fetchedQuizContent.payload);
+        setDefinedQuiz(true);
     }
 
 
@@ -63,7 +66,8 @@ export const QuizPage = () =>{
             />
 
             <Section>
-                <QuizForm formSubmitHandler={handleFormSubmit}/>
+                {!definedQuiz ? <QuizForm formSubmitHandler={handleFormSubmit}/> : null}
+                
 
                 {definedQuiz ? createQuiz() : null}
             </Section>
