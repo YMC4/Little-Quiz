@@ -4,6 +4,7 @@ import { Question } from "./Question";
 
 export const Quiz = ({quizContent} : {quizContent:any}) =>{
     const [quizQuestions, setQuizQuestions] = useState<any[]>(returnRandomQuestionArray(quizContent));
+    const [isResultsUp, setIsResultUp] = useState(false)
     console.log(quizQuestions)
 
     function handleQuestion(ev : any){
@@ -22,18 +23,23 @@ export const Quiz = ({quizContent} : {quizContent:any}) =>{
             }
         }
 
+        setIsResultUp(true);
         alert(`You have ${points} points on ${quizQuestions.length}`);
 
 
     }
 
     return(
-        <form onSubmit={handleQuestion}>
+        (isResultsUp ? <form onSubmit={handleQuestion}>
             <h1>Quiz</h1>
             {(quizQuestions !== undefined || quizQuestions !== null) ? quizQuestions.map((question, id) => <Question questionID={id+1}  questionContent={question}/>) : null}
             <button type="submit">Complete Quiz</button>
         </form>
-    )
+        :
+        null
+        
+    ))
+        
 }
 
 function returnRandomQuestionArray(questionArray : any): any{
